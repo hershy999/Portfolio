@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="20" fill="#151412"/>
+  <rect x="1" y="1" width="958" height="538" rx="19" stroke="#ffffff" stroke-opacity="0.08"/>
+  <!-- Top Header -->
+  <rect x="28" y="24" width="260" height="14" rx="7" fill="#ead7d7" fill-opacity="0.85"/>
+  <rect x="28" y="46" width="170" height="8" rx="4" fill="#8f6f73" fill-opacity="0.6"/>
+  <rect x="760" y="24" width="172" height="28" rx="14" fill="#22211f" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="782" y="42" fill="#d7b5b6" font-family="monospace" font-size="11">STATUS: ALL CONTRACTS</text>
+  <!-- KPI Strip -->
+  <rect x="28" y="80" width="212" height="84" rx="14" fill="#1e1c1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="256" y="80" width="212" height="84" rx="14" fill="#1e1c1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="484" y="80" width="212" height="84" rx="14" fill="#1e1c1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="712" y="80" width="220" height="84" rx="14" fill="#1e1c1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="46" y="106" fill="#b89da0" font-family="sans-serif" font-size="11" letter-spacing="1">TOTAL REVENUE</text>
+  <rect x="46" y="122" width="110" height="20" rx="6" fill="#fcf8f7" fill-opacity="0.85"/>
+  <text x="274" y="106" fill="#b89da0" font-family="sans-serif" font-size="11" letter-spacing="1">TOTAL DEALS</text>
+  <rect x="274" y="122" width="84" height="20" rx="6" fill="#c69898" fill-opacity="0.85"/>
+  <text x="502" y="106" fill="#b89da0" font-family="sans-serif" font-size="11" letter-spacing="1">CONVERSION RATE</text>
+  <rect x="502" y="122" width="90" height="20" rx="6" fill="#a8c5a0" fill-opacity="0.85"/>
+  <text x="730" y="106" fill="#b89da0" font-family="sans-serif" font-size="11" letter-spacing="1">TOTAL CONTACTS</text>
+  <rect x="730" y="122" width="96" height="20" rx="6" fill="#ead7d7" fill-opacity="0.75"/>
+  <!-- Left Panel: Conversion Funnel -->
+  <rect x="28" y="182" width="440" height="330" rx="16" fill="#1e1c1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="48" y="212" fill="#ead7d7" font-family="sans-serif" font-size="13" font-weight="600">Pipeline Conversion Funnel</text>
+  <rect x="68" y="242" width="360" height="52" rx="10" fill="#8f6f73" fill-opacity="0.85"/>
+  <text x="88" y="273" fill="#fcf8f7" font-family="monospace" font-size="12">Initial Leads</text>
+  <rect x="108" y="312" width="280" height="52" rx="10" fill="#c69898" fill-opacity="0.85"/>
+  <text x="128" y="343" fill="#22211f" font-family="monospace" font-size="12">Total Deals</text>
+  <rect x="158" y="382" width="180" height="52" rx="10" fill="#a8c5a0" fill-opacity="0.85"/>
+  <text x="178" y="413" fill="#22211f" font-family="monospace" font-size="12">Active Deals</text>
+  <text x="48" y="486" fill="#8f6f73" font-family="monospace" font-size="11">PLACEHOLDER PREVIEW — REPLACE IN public/images/projects/crm-dashboard/</text>
+  <!-- Right Panel: Revenue by Industry & Marketing ROI -->
+  <rect x="484" y="182" width="448" height="156" rx="16" fill="#1e1c1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="504" y="212" fill="#ead7d7" font-family="sans-serif" font-size="13" font-weight="600">Revenue by Industry &amp; Rep</text>
+  <rect x="504" y="232" width="320" height="14" rx="7" fill="#c69898" fill-opacity="0.8"/>
+  <rect x="504" y="258" width="250" height="14" rx="7" fill="#8f6f73" fill-opacity="0.8"/>
+  <rect x="504" y="284" width="190" height="14" rx="7" fill="#d7b5b6" fill-opacity="0.65"/>
+  <rect x="504" y="310" width="140" height="14" rx="7" fill="#ead7d7" fill-opacity="0.45"/>
+  <rect x="484" y="356" width="448" height="156" rx="16" fill="#1e1c1a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="504" y="386" fill="#ead7d7" font-family="sans-serif" font-size="13" font-weight="600">Marketing Spend vs. Realized Revenue</text>
+  <circle cx="550" cy="468" r="7" fill="#c69898"/>
+  <circle cx="605" cy="450" r="9" fill="#a8c5a0"/>
+  <circle cx="660" cy="436" r="11" fill="#d7b5b6"/>
+  <circle cx="725" cy="422" r="8" fill="#c69898"/>
+  <circle cx="790" cy="408" r="12" fill="#a8c5a0"/>
+  <circle cx="855" cy="396" r="9" fill="#ead7d7"/>
+  <line x1="520" y1="482" x2="885" y2="394" stroke="#8f6f73" stroke-dasharray="4 4" stroke-width="1.5"/>
+</svg>
